@@ -191,7 +191,7 @@ endif()
 
 include(${CMAKE_CURRENT_LIST_DIR}/Modules/FindUnwind.cmake)
 if (NOT unwind_FOUND)
-  if(${CMAKE_SYSTEM_NAME} STREQUAL Darwin)
+  if(${CMAKE_SYSTEM_NAME} STREQUAL Darwin OR WIN32)
     set(LUAJIT_NO_UNWIND OFF)
   else()
     set(LUAJIT_NO_UNWIND ON)

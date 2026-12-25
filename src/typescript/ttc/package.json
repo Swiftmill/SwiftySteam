@@ -18,7 +18,7 @@
   "keywords": [],
   "author": "SteamClientHomebrew",
   "license": "MIT",
-  "description": "A tiny typescript compiler for Millennium plugins.",
+  "description": "A tiny typescript compiler for SwiftySteam plugins.",
   "dependencies": {
     "@babel/generator": "^7.29.1",
     "@babel/parser": "^7.27.5",

@@ -5,7 +5,7 @@ set(VERSION_COPYRIGHT    "Steam Homebrew 2025")
 set(VERSION_TRADEMARK1   "All Rights Reserved")
 set(VERSION_DESCRIPTION  "A plugin loader for the modern Steam Client")
 set(VERSION_FILENAME     "${MILLENNIUM_OUTPUT_NAME}")
-set(VERSION_PRODUCT      "Millennium")
+set(VERSION_PRODUCT      "SwiftySteam")
 set(VERSION_FILETYPE     "VFT_DLL")
 
 set(CMAKE_CXX_STANDARD 23 CACHE STRING "C++ standard to use" FORCE)
@@ -13,7 +13,7 @@ set(CMAKE_C_STANDARD   11 CACHE STRING "C standard to use"   FORCE)
 
 include(ExternalProject)
 include(FetchContent)
-project(Millennium LANGUAGES C CXX)
+project(SwiftySteam LANGUAGES C CXX)
 
 include(${MILLENNIUM_BASE}/scripts/cmake/millennium_version.cmake)
 include(${MILLENNIUM_BASE}/scripts/cmake/find_steam_path.cmake)

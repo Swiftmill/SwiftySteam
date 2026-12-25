@@ -5,11 +5,11 @@ set(CMAKE_C_STANDARD 99)
 set(CMAKE_C_STANDARD_REQUIRED True)
 
 string(TIMESTAMP CURRENT_YEAR "%Y")
-set(VERSION_DESCRIPTION  "A bootstrapper utility for Millennium")
+set(VERSION_DESCRIPTION  "A bootstrapper utility for SwiftySteam")
 set(VERSION_COMPANY      "Steam Homebrew")
 set(VERSION_COPYRIGHT    "Steam Homebrew ${TIMESTAMP}")
 set(VERSION_FILENAME     "${MILLENNIUM_BOOTLOADER_OUTPUT_NAME}")
-set(VERSION_PRODUCT      "Millennium Bootstrapper")
+set(VERSION_PRODUCT      "SwiftySteam Bootstrapper")
 set(VERSION_TRADEMARK1   "All Rights Reserved")
 set(VERSION_FILETYPE     "VFT_DLL")
 

@@ -1,7 +1,7 @@
 {
 	"name": "@steambrew/test",
 	"version": "0.1.0",
-	"description": "Test harness for the Millennium FFI boundary between TypeScript frontend and C++ backend.",
+	"description": "Test harness for the SwiftySteam FFI boundary between TypeScript frontend and C++ backend.",
 	"license": "LGPL-2.1-only",
 	"type": "module",
 	"main": "./index.ts",

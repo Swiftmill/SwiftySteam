@@ -17,7 +17,7 @@
     "type": "module",
     "name": "core",
     "version": "1.0.0",
-    "description": "The core functionality plugin for Millennium",
+    "description": "The core functionality plugin for SwiftySteam",
     "main": "./index.jsx",
     "author": "Millennium",
     "license": "MIT",

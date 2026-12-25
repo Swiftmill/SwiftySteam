@@ -1,4 +1,4 @@
-# Millennium
+# SwiftySteam
 
 [Home Page](https://steambrew.app/) • [Discord](https://steambrew.app/discord) • [Documentation](https://docs.steambrew.app/)
 
@@ -10,11 +10,11 @@ Open-source modding framework for creating and managing Steam Client themes and 
 
 ## Installation[^1]
 
-Installing Millennium is only a few steps. See [here](https://docs.steambrew.app/users/getting-started/installation) for a more detailed guide.
+Installing SwiftySteam is only a few steps. See [here](https://docs.steambrew.app/users/getting-started/installation) for a more detailed guide.
 
 ## Packaging Status[^2]
 
-Millennium has been packaged/ported to the following external repositories. SteamClientHomebrew **only maintains select** derivatives, all other repositories and maintained by the community.  
+SwiftySteam has been packaged/ported to the following external repositories. SteamClientHomebrew **only maintains select** derivatives, all other repositories and maintained by the community.  
 
 * NixOS: https://github.com/SteamClientHomebrew/Millennium/discussions/832
 * Arch Linux (AUR): https://github.com/SteamClientHomebrew/Millennium/discussions/833
@@ -39,7 +39,7 @@ Refer to [BUILDING.md](.github/docs/BUILDING.md) for build instructions for your
 
 ### Adding a new locale
 
-Only languages officially supported by the Steam can be added to the Millennium. 
+Only languages officially supported by the Steam can be added to SwiftySteam. 
 Check the list [here](https://partner.steamgames.com/doc/store/localization/languages) in the **"Full Platform Supported Languages"** section.
 Base your locale on the existing [english](./src/locales/english.json) locale, and place it among the [existing](./src/locales) locales. 
 Name the file **lang.json** where *lang* is the **"API language code"** from the [supported language list](https://partner.steamgames.com/doc/store/localization/languages) 
@@ -68,9 +68,9 @@ Locales that have not yet translated recent additions to the English locale fall
 
 Free code signing on Windows provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/)
 
-[^1]: Installing and using Millennium
+[^1]: Installing and using SwiftySteam
 [^2]: External repository packaging status
-[^3]: Building and developing with Millennium's source code
-[^4]: View Millennium feature list
-[^5]: Millennium language support 
+[^3]: Building and developing with SwiftySteam's source code
+[^4]: View SwiftySteam feature list
+[^5]: SwiftySteam language support 
 [^6]: Code signing certificate sponsorship
